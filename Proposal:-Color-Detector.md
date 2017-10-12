@@ -2,3 +2,6 @@ Our plan for the practicum project is to create circuit which can detect differe
 
 Initial sketch:  
 <img src="https://raw.githubusercontent.com/jeffudall/Team14/master/images/color_chooser_sketch.PNG" alt="color chooser sketch" height="348" width="693">
+
+LCD on prototype board  
+![LCD prototype](https://raw.githubusercontent.com/jeffudall/Team14/master/images/LCD_working.png)
