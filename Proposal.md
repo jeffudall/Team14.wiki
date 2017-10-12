@@ -1,2 +1,0 @@
-Welcome to the Team14 wiki!
-Our plan for the practicum project is to create circuit which can detect different colors. Our circuit will use an RGB sensor to detect color and send this signal to a processor. The processor will output to a text display and a speaker to communicate the color to the user. The circuit will run off a battery and will have an on/off switch. This product could be used by blind people and people who are color blind.
