@@ -1,6 +1,6 @@
 ### Week 1 - Sunday, October 15, 2017
 
-**Matthew Fleetwood** -  
+**Matt Fleetwood** -  
 Past week: 
 Discussed project goals and requirements
 Started working on the LCD circuit
