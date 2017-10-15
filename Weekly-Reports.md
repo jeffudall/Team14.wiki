@@ -12,7 +12,6 @@ Tested LCD circuit for a static print and auto-scrolling
 Modified the auto-scrolling program to display text
 Started reading Arduino firmware guide(s)
 Started reading Adafruit RGB program sensor libraries
-
 Helped write the PDS document
 Met with the team 1 PM Sunday, 10 - 14
 
