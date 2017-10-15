@@ -10,4 +10,7 @@ Initial sketch:
 LCD on prototype board  
 ![LCD prototype](https://raw.githubusercontent.com/jeffudall/Team14/master/images/LCD_working.png)
 
+RGB sensor circuit
+![Draft circuit for the RGB sensor.](https://github.com/jeffudall/Team14/blob/master/images/RGB_draft1.jpg)
+
 #Background
