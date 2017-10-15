@@ -20,12 +20,12 @@ To design and build a color reader device to read colors on clothing and give a 
  
 ## Need Statements
 The device needs to meet the following requirements:
-It must use an RGB sensor to get color input from clothing
-It must display color from sensor on a display
-It must play an audio file from speaker identifying color
-It must include a button that when held down will read color
-It must work under it’s own power
-It must have an on/off power switch
+- It must use an RGB sensor to get color input from clothing
+- It must display color from sensor on a display
+- It must play an audio file from speaker identifying color
+- It must include a button that when held down will read color
+- It must work under it’s own power
+- It must have an on/off power switch
 
 ## Functionality
 The device should be able to be used with little instruction. It will be handheld with some sort of button the user can press to begin reading color information. The RGB sensor will flash a white LED and then read the color at the front of the sensor. The user must place the sensor in front of the clothing they wish to scan, press the button, and then they will get a readout on the screen and the speaker will play an audio file telling the user the color.
