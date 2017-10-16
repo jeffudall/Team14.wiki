@@ -1,6 +1,6 @@
 
 Sketch:  
-<img src="https://raw.githubusercontent.com/jeffudall/Team14/master/images/project_sketch_2.PNG" alt="color chooser sketch" height="348" width="693">
+<img src="https://raw.githubusercontent.com/jeffudall/Team14/master/images/project_sketch_2.PNG" alt="color chooser sketch" height="500" width="700">
 
 RGB sensor circuit  
 <img src="https://github.com/jeffudall/Team14/blob/master/images/RGB_draft1.jpg" alt="Draft circuit for the RGB sensor." height="348" width="693">
