@@ -24,5 +24,5 @@ Past week: I added the color selector sketch to the Github proposal page. I also
 Current week: Drew new sketch (V2). Contributed to the Product Design Specification document. 
 
 **James Witcher** -  
-Past week:  
-Current week:  
+Past week: Parts for prototype ordered/received, and initial prototype built. Spent better part of time getting software to connect and get color indicator to work.  
+Current week:  Initial prototype to work next will need to incorporate LCD
