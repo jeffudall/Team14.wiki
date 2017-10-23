@@ -29,7 +29,8 @@ Current week:
 
 **James Witcher** -  
 Past week: Initial prototype to work next will need to incorporate LCD
-Current week:  
+Current week: 
+Past week:      
 
 
 ### Week 1 - Sunday, October 15, 2017
