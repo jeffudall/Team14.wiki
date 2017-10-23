@@ -16,7 +16,8 @@ Researched the firmware installation process for Arduino
 Found a NN library for a Multi-layer Perceptron (MLP)                                                                            
 Found short guides for the firmware installation process                                                                            
 Started building the RGB sensor circut                                                                            
-Started combining the RGB and LCD circuits                                                                            
+Started combining the RGB and LCD circuits
+Helped write the assumptions, weights, and conclusion for HW3                                                                            
 Met with the team 1 PM Sunday, 10 - 22                                                                             
 
 **Bruce Griffin** -  
