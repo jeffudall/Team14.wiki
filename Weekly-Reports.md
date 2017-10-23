@@ -1,4 +1,4 @@
-### Week 1 - Sunday, October 22, 2017
+### Week 2 - Sunday, October 22, 2017
 
 **Matt Fleetwood** -  
 Past week:                                                                                                            
