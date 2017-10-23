@@ -11,13 +11,13 @@ Helped write the PDS document
 Met with the team 1 PM Sunday, 10 - 14
 
 Current week: 
-Researched a neural network for the main program's software
-Researched the firmware installation process for Arduino
-Found a NN library for a Multi-layer Perceptron (MLP)
-Found short guides for the firmware installation process
-Started building the RGB sensor circut
-Started combining the RGB and LCD circuits
-Met with the team 1 PM Sunday, 10 - 22 
+Researched a neural network for the main program's software                                                                            
+Researched the firmware installation process for Arduino                                                                            
+Found a NN library for a Multi-layer Perceptron (MLP)                                                                            
+Found short guides for the firmware installation process                                                                            
+Started building the RGB sensor circut                                                                            
+Started combining the RGB and LCD circuits                                                                            
+Met with the team 1 PM Sunday, 10 - 22                                                                             
 
 **Bruce Griffin** -  
 Past week:  
