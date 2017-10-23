@@ -28,8 +28,8 @@ Past week: Drew new sketch (V2). Contributed to the Product Design Specification
 Current week: 
 
 **James Witcher** -  
-Past week: Initial prototype to work next will need to incorporate LCD
-Current week:                                                                                                               
+Past week: Initial prototype to work next will need to incorporate LCD     
+Current week:                                                                                                            
 
 
 ### Week 1 - Sunday, October 15, 2017
