@@ -10,7 +10,7 @@ Started reading Adafruit RGB program sensor libraries
 Helped write the PDS document                                                                                        
 Met with the team 1 PM Sunday, 10 - 14
 
-Current week: 
+Current week:                                                                                                                                                         
 Researched a neural network for the main program's software                                                                            
 Researched the firmware installation process for Arduino                                                                            
 Found a NN library for a Multi-layer Perceptron (MLP)                                                                            
