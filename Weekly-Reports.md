@@ -25,7 +25,7 @@ Past week:
 Current week:
 
 **Jeffrey Udall** -   
-Past week: Helped research and compile the HW3 document on decision making. Researched EAGLE CAD files for components of our test board for our schematic. Made new schematic file in EAGLE CAD with Arduino board and color sensor and uploaded to GitHub page.
+Past week: Helped research and compile the HW3 document on decision making. Researched EAGLE CAD files for components of our test board for our schematic. Made new schematic file in EAGLE CAD with Arduino board and color sensor and uploaded to GitHub page.  
 Current week: Finish preliminary schematic and work on project schedule for homework 4
 
 **James Witcher** -  
