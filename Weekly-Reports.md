@@ -25,8 +25,8 @@ Past week:
 Current week:
 
 **Jeffrey Udall** -   
-Past week: Drew new sketch (V2). Contributed to the Product Design Specification document. 
-Current week: 
+Past week: Helped research and compile the HW3 document on decision making. Researched EAGLE CAD files for components of our test board for our schematic. Made new schematic file in EAGLE CAD with Arduino board and color sensor and uploaded to GitHub page.
+Current week: Finish preliminary schematic and work on project schedule for homework 4
 
 **James Witcher** -  
 Past week: Initial prototype to work next will need to incorporate LCD     
