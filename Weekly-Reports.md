@@ -1,63 +1,63 @@
-### Week 2 - Sunday, October 22, 2017
+## Week 2 - Sunday, October 22, 2017
 
-**Matt Fleetwood** -  
-Past week:                                                                                                            
-Read Arduino schematic for the LCD circuit                                                                        
-Tested LCD circuit for a static print and auto-scrolling                                                           
-Modified the auto-scrolling program to display text
-Started reading Arduino firmware guide(s)
-Started reading Adafruit RGB program sensor libraries                                                                
-Helped write the PDS document                                                                                        
-Met with the team 1 PM Sunday, 10 - 14
+### Matt Fleetwood
+Past week:  
+- Read Arduino schematic for the LCD circuit
+- Tested LCD circuit for a static print and auto-scrolling
+- Modified the auto-scrolling program to display text
+- Started reading Arduino firmware guide(s)
+- Started reading Adafruit RGB program sensor libraries
+- Helped write the PDS document
+- Met with the team 1 PM Sunday, 10 - 14
 
-Current week:                                                                                                                                                         
-Researched a neural network for the main program's software                                                                            
-Researched the firmware installation process for Arduino                                                                            
-Found a NN library for a Multi-layer Perceptron (MLP)                                                                            
-Found short guides for the firmware installation process                                                                            
-Started building the RGB sensor circut                                                                            
-Started combining the RGB and LCD circuits
-Helped write the assumptions, weights, and conclusion for HW3                                                                            
-Met with the team 1 PM Sunday, 10 - 22                                                                             
+Current week:
+- Researched a neural network for the main program's software
+- Researched the firmware installation process for Arduino
+- Found a NN library for a Multi-layer Perceptron (MLP)
+- Found short guides for the firmware installation process
+- Started building the RGB sensor circut
+- Started combining the RGB and LCD circuits
+- Helped write the assumptions, weights, and conclusion for HW3
+- Met with the team 1 PM Sunday, 10 - 22                                                                             
 
-**Bruce Griffin** -  
+### Bruce Griffin
 Past week:  
 Current week:
 
-**Jeffrey Udall** -   
+### Jeffrey Udall 
 Past week: Helped research and compile the HW3 document on decision making. Researched EAGLE CAD files for components of our test board for our schematic. Made new schematic file in EAGLE CAD with Arduino board and color sensor and uploaded to GitHub page.  
 Current week: Finish preliminary schematic and work on project schedule for homework 4
 
-**James Witcher** -  
+### James Witcher  
 Past week: Initial prototype to work next will need to incorporate LCD     
 Current week:                                                                                                            
 
 
-### Week 1 - Sunday, October 15, 2017
+## Week 1 - Sunday, October 15, 2017
 
-**Matt Fleetwood** -  
-Past week:                                                                                                            
-Discussed project goals and requirements                                                                            
-Started working on the LCD circuit                                                                                      
-Met with the team 1 PM Sunday, 10 - 07 
+### Matt Fleetwood  
+Past week:
+- Discussed project goals and requirements 
+- Started working on the LCD circuit                                                                                      
+- Met with the team 1 PM Sunday, 10 - 07
 
 Current week:  
-Read Arduino schematic for the LCD circuit                                                                        
-Tested LCD circuit for a static print and auto-scrolling                                                           
-Modified the auto-scrolling program to display text
-Started reading Arduino firmware guide(s)
-Started reading Adafruit RGB program sensor libraries                                                                
-Helped write the PDS document                                                                                        
-Met with the team 1 PM Sunday, 10 - 14
+- Read Arduino schematic for the LCD circuit
+- Tested LCD circuit for a static print and auto-scrolling
+- Modified the auto-scrolling program to display text
+- Started reading Arduino firmware guide(s)
+- Started reading Adafruit RGB program sensor libraries
+- Helped write the PDS document
+- Met with the team 1 PM Sunday, 10 - 14
 
-**Bruce Griffin** -  
+### Bruce Griffin
 Past week:  
 Current week:
 
-**Jeffrey Udall** -   
+### Jeffrey Udall
 Past week: I added the color selector sketch to the Github proposal page. I also took the Eagle CAD class on Saturday morning.  
 Current week: Drew new sketch (V2). Contributed to the Product Design Specification document. 
 
-**James Witcher** -  
+### James Witcher 
 Past week: Parts for prototype ordered/received, and initial prototype built. Spent better part of time getting software to connect and get color indicator to work.  
 Current week:  Initial prototype to work next will need to incorporate LCD
