@@ -1,3 +1,39 @@
+## Week 3 - Sunday, October 29, 2017
+
+### Matt Fleetwood
+Past week:  
+- Researched a neural network for the main program's software
+- Researched the firmware installation process for Arduino
+- Found a NN library for a Multi-layer Perceptron (MLP)
+- Found short guides for the firmware installation process
+- Started building the RGB sensor circut
+- Started combining the RGB and LCD circuits
+- Helped write the assumptions, weights, and conclusion for HW3
+- Met with the team 1 PM Sunday, 10 - 29    
+
+Current week:
+- Tested the LCD and RGB circuit
+- Wrote the control structure for the LCD + RGB program
+- Tested the SD card module with the speaker (circuit)
+- Tested the SD module and speaker program
+- Integrated the LCD, RGB, and speaker circuits
+- Began debugging the integrated circuit / software
+- Helped write the schedule homework due Thursday
+- Met with the team 1 PM Sunday, 10 - 29                                                                             
+
+### Bruce Griffin
+Past week:  
+Current week:
+
+### Jeffrey Udall 
+Past week: Helped research and compile the HW3 document on decision making. Researched EAGLE CAD files for components of our test board for our schematic. Made new schematic file in EAGLE CAD with Arduino board and color sensor and uploaded to GitHub page.  
+Current week: Finish preliminary schematic and work on project schedule for homework 4
+
+### James Witcher  
+Past week: Initial prototype to work next will need to incorporate LCD     
+Current week:                                                                                                            
+
+
 ## Week 2 - Sunday, October 22, 2017
 
 ### Matt Fleetwood
