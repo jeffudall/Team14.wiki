@@ -30,8 +30,15 @@ Past week: Helped research and compile the HW3 document on decision making. Rese
 Current week: Finish preliminary schematic and work on project schedule for homework 4
 
 ### James Witcher  
-Past week: Initial prototype to work next will need to incorporate LCD     
-Current week:                                                                                                            
+Past week: 
+-New parts tested for smaller footprint.
+-Initial enclosure designed and submitted to team for consideration.   
+-Met with team for HW#5 final submission. 
+Current week: 
+-New LCD received and tested will give to Matt for integration into prototype.
+-Final operation will be determined this week. 
+-Final Schematic to be finished  this weekend.
+                                                                                                    
 
 
 ## Week 2 - Sunday, October 22, 2017
@@ -66,7 +73,7 @@ Current week: Finish preliminary schematic and work on project schedule for home
 
 ### James Witcher  
 Past week: Initial prototype to work next will need to incorporate LCD     
-Current week:                                                                                                            
+Current week: Preliminary schematic turned in for homework 4                                                                                                         
 
 
 ## Week 1 - Sunday, October 15, 2017
