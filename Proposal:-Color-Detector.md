@@ -7,4 +7,3 @@ LCD on prototype board
 ![LCD prototype](https://raw.githubusercontent.com/jeffudall/Team14/master/images/LCD_working.png)
 
 Enclosure (first run)
-Team14/images/Enclosure Sensor side V1.JPG
