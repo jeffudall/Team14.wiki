@@ -7,3 +7,9 @@ LCD on prototype board
 ![LCD prototype](https://raw.githubusercontent.com/jeffudall/Team14/master/images/LCD_working.png)
 
 Enclosure (first run)
+
+Back (sensor side)
+![](https://github.com/jeffudall/Team14/blob/master/images/Enclosure%20Sensor%20side%20V1.JPG)
+
+Front (speaker/LCD)
+![](https://github.com/jeffudall/Team14/blob/master/images/Enclosure%20Speaker_LCD%20V1.JPG)
