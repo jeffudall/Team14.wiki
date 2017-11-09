@@ -13,8 +13,8 @@ Past week: Worked on Homework 5, ordered new Arduino test board
 Current week: Help finalize schematic and draft board layout
 
 ### James Witcher  
-Past week: 
-Current week: 
+Past week:   
+Current week:  
 
 ## Week 3 - Sunday, October 29, 2017
 
