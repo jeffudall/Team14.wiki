@@ -1,3 +1,21 @@
+## Week 4 - Sunday, Nov. 5, 2017
+
+### Matt Fleetwood
+Past week:  
+Current week:                                                                 
+
+### Bruce Griffin
+Past week:  
+Current week:
+
+### Jeffrey Udall 
+Past week: Worked on Homework 5, ordered new Arduino test board
+Current week: Help finalize schematic and draft board layout
+
+### James Witcher  
+Past week: 
+Current week: 
+
 ## Week 3 - Sunday, October 29, 2017
 
 ### Matt Fleetwood
