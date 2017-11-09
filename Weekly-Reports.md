@@ -9,7 +9,7 @@ Past week:
 Current week:
 
 ### Jeffrey Udall 
-Past week: Worked on Homework 5, ordered new Arduino test board
+Past week: Worked on Homework 5, ordered new Arduino test board  
 Current week: Help finalize schematic and draft board layout
 
 ### James Witcher  
