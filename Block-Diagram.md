@@ -1,0 +1,1 @@
+![](file:///Users/brucegriffin/Downloads/Block%20Diagram.pdf)
