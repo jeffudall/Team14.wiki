@@ -1,1 +1,0 @@
-Detailed block diagram of the color detector
