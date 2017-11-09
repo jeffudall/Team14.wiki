@@ -1,1 +1,1 @@
-![](chrome-extension://mhjfbmdgcfjbbpaeojofohoefgiehjai/index.html)
+[High level block diagram of the color detector](https://docs.google.com/document/d/e/2PACX-1vR4skDUEPafZlXbnLBx-Xl9jVzKrraOiN6fmtbAUKvNswKoLFDQN9ToUs7b_z_ichex1gmayn-H0kjQ/pub)
