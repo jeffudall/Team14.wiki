@@ -1,3 +1,33 @@
+## Week 5 - Sunday, Nov. 12, 2017
+
+### Matt Fleetwood
+Past week: 
+- Debugged SD card module + RGB sensor + RedBoard LCD circuit / software
+- Tested (in software) a state bit to keep track of using audio or visual
+- Wrote algorithm for RedBoard LCD and RGB sensor program
+- Started final documentation report                
+- Met with the team Saturday, 11 - 4    
+
+Current week: 
+- Debugged SD card module + RGB sensor + RedBoard LCD circuit / software
+- Tested (in software) a state bit to keep track of using audio or visual
+- Wrote algorithm for RedBoard LCD and RGB sensor program
+- Started final documentation report                
+- Met with the team Saturday, 11 - 4                                               
+
+### Bruce Griffin
+Past week:  
+Current week:
+
+### Jeffrey Udall 
+Past week: Help finalize schematic and draft board layout 
+Current week: 
+
+### James Witcher  
+Past week:   
+Current week:  
+
+
 ## Week 4 - Sunday, Nov. 5, 2017
 
 ### Matt Fleetwood
