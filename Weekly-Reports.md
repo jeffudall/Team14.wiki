@@ -1,8 +1,21 @@
 ## Week 4 - Sunday, Nov. 5, 2017
 
 ### Matt Fleetwood
-Past week:  
-Current week:                                                                 
+Past week: 
+- Tested the LCD and RGB circuit
+- Wrote the control structure for the LCD + RGB program
+- Tested the SD card module with the speaker (circuit)
+- Tested the SD module and speaker program
+- Integrated the LCD, RGB, and speaker circuits
+- Began debugging the integrated circuit / software
+- Helped write the schedule homework due Thursday
+- Met with the team 1 PM Sunday, 10 - 29   
+Current week: 
+- Debugged SD card module + RGB sensor + RedBoard LCD circuit / software
+- Tested (in software) a state bit to keep track of using audio or visual
+- Wrote algorithm for RedBoard LCD and RGB sensor program
+- Started final documentation report                
+- Met with the team Saturday, 11 - 4                                               
 
 ### Bruce Griffin
 Past week:  
