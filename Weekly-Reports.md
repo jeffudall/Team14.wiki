@@ -10,6 +10,7 @@ Past week:
 - Began debugging the integrated circuit / software
 - Helped write the schedule homework due Thursday
 - Met with the team 1 PM Sunday, 10 - 29   
+
 Current week: 
 - Debugged SD card module + RGB sensor + RedBoard LCD circuit / software
 - Tested (in software) a state bit to keep track of using audio or visual
