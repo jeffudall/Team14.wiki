@@ -9,10 +9,12 @@ Past week:
 - Met with the team Saturday, 11 - 4    
 
 Current week: 
-- Debugged SD card module + RGB sensor + RedBoard LCD circuit / software
-- Tested (in software) a state bit to keep track of using audio or visual
-- Wrote algorithm for RedBoard LCD and RGB sensor program
-- Started final documentation report                
+- Decided to remove SD card module + speaker from the final product
+- Researched operation of the OLED (LCD) device
+- Tested OLED device on the Arduino Uno board
+- Re-wrote program (for modularity and abstraction) using functions
+- Worked on next HW assignment (#6)
+- Worked on final documentation report                
 - Met with the team Saturday, 11 - 4                                               
 
 ### Bruce Griffin
