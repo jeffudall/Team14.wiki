@@ -5,7 +5,7 @@ You can download the EAGLE CAD file, **Team_14_DRAFT_03.sch**, in the [EAGLE fil
 ## Components
 Here are schematics of the components we will be attaching to our board:
 
-Microprocessor:
+ATmega328 Microprocessor:
 ![microprocessor](https://raw.githubusercontent.com/jeffudall/Team14/master/images/ATMEGA328chip.JPG)
 
 Color sensor:
