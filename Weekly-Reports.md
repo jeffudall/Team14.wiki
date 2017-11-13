@@ -22,8 +22,8 @@ Past week:
 Current week:
 
 ### Jeffrey Udall 
-Past week: Help finalize schematic and draft board layout 
-Current week: 
+Past week: Help finalize schematic and draft board layout  
+Current week: Meet with instructor and group to finalize board layout. Update GitHub pages.
 
 ### James Witcher  
 Past week:   
