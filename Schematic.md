@@ -2,6 +2,21 @@ Here is our first draft of the complete schematic before consulting with the ins
 ![Draft schematic](https://raw.githubusercontent.com/jeffudall/Team14/master/images/Prelim_Sch_02.JPG)
 You can download the EAGLE CAD file, **Team_14_DRAFT_03.sch**, in the [EAGLE files folder](https://github.com/jeffudall/Team14/tree/master/EAGLE_files) 
 
-Below was our first pass at a schematic (using the Arduino schematic):
+## Components
+Here are schematics of the components we will be attaching to our board:
+
+Microprocessor:
+![microprocessor](https://raw.githubusercontent.com/jeffudall/Team14/master/images/ATMEGA328chip.JPG)
+
+Color sensor:
+![color sensor](https://raw.githubusercontent.com/jeffudall/Team14/master/images/color_sensor.JPG)
+
+OLED screen:
+![OLED](https://raw.githubusercontent.com/jeffudall/Team14/master/images/OLED_screen.JPG)
+
+Power adapter:
+![power](https://raw.githubusercontent.com/jeffudall/Team14/master/images/power_adaptor.JPG)
+
+Below was our first pass at a schematic (using the Arduino schematic). You can see our original LCD screen and speaker in this older version:
 ![Raw first pass schematic](https://raw.githubusercontent.com/jeffudall/Team14/master/images/Prelim_Sch.JPG)
 You can download the EAGLE CAD file, **schematic_prelim_03.sch**, in the [EAGLE files folder](https://github.com/jeffudall/Team14/tree/master/EAGLE_files) 
