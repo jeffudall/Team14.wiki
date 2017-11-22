@@ -1,3 +1,10 @@
+
+
+Final schematic layout file (ver. 4.5) used to make our printed boards. (NOTE: We removed all other components from this schematic - so this is the PCB, not the whole device.)
+![final schematic](https://raw.githubusercontent.com/jeffudall/Team14/master/images/Prelim_Sch_04.5.JPG)
+You can download the EAGLE CAD file, **Team_14_PCB_Ver4.5.sch**, in the [EAGLE files folder](https://github.com/jeffudall/Team14/tree/master/EAGLE_files) 
+
+
 Here is our first draft of the complete schematic before consulting with the instructor:
 ![Draft schematic](https://raw.githubusercontent.com/jeffudall/Team14/master/images/Prelim_Sch_02.JPG)
 You can download the EAGLE CAD file, **Team_14_DRAFT_03.sch**, in the [EAGLE files folder](https://github.com/jeffudall/Team14/tree/master/EAGLE_files) 
