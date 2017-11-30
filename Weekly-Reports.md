@@ -1,3 +1,60 @@
+## Week 8 - Sunday, Dec. 3, 2017
+
+### Matt Fleetwood
+Past week: 
+Current week:                                           
+
+### Bruce Griffin
+Past week:  
+Current week:
+
+### Jeffrey Udall 
+Past week: 
+Current week:
+
+### James Witcher  
+Past week:
+Current week:
+
+
+## Week 7 - Sunday, Nov. 26, 2017
+
+### Matt Fleetwood
+Past week: 
+Current week:                                           
+
+### Bruce Griffin
+Past week:  
+Current week:
+
+### Jeffrey Udall 
+Past week: 
+Current week:
+
+### James Witcher  
+Past week:
+Current week:
+
+
+## Week 6 - Sunday, Nov. 19, 2017
+
+### Matt Fleetwood
+Past week: 
+Current week:                                           
+
+### Bruce Griffin
+Past week:  
+Current week:
+
+### Jeffrey Udall 
+Past week: 
+Current week:
+
+### James Witcher  
+Past week:
+Current week:
+
+
 ## Week 5 - Sunday, Nov. 12, 2017
 
 ### Matt Fleetwood
