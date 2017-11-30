@@ -26,8 +26,8 @@ Past week: Help finalize schematic and draft board layout
 Current week: Meet with instructor and group to finalize board layout. Update GitHub pages.
 
 ### James Witcher  
-Past week:   
-Current week:  
+Past week:Troubleshooting possible memory issue, Jeff to order arduino mega.   
+Current week: Board layout submitted. Parts ordered. 
 
 
 ## Week 4 - Sunday, Nov. 5, 2017
@@ -59,8 +59,8 @@ Past week: Worked on Homework 5, ordered new Arduino test board
 Current week: Help finalize schematic and draft board layout
 
 ### James Witcher  
-Past week:   
-Current week:  
+Past week: Troubleshooting possible memory issue, Jeff to order arduino mega.
+Current week:Final schematic submitted. Met with team.
 
 ## Week 3 - Sunday, October 29, 2017
 
