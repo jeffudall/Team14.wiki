@@ -1,7 +1,7 @@
 ## Week 8 - Sunday, Dec. 3, 2017
 
 ### Matt Fleetwood
-Past week: 
+Past week:  
 Current week:                                           
 
 ### Bruce Griffin
@@ -13,14 +13,14 @@ Past week: Flashed microcontroller with arduino bootloader, ordered
 Current week: Trouble shooting microcontroller programing errors. Edited and added content to presentation slides. Picked up ordered parts. Will present final project on Thursday.
 
 ### James Witcher  
-Past week:
+Past week:  
 Current week:
 
 
 ## Week 7 - Sunday, Nov. 26, 2017
 
 ### Matt Fleetwood
-Past week: 
+Past week:  
 Current week:                                           
 
 ### Bruce Griffin
@@ -32,27 +32,27 @@ Past week: Ordered stencil from Osh Stencil.
 Current week: Will load Arduino boot-loader onto micro-controller so we can upload the color sensor program to it.
 
 ### James Witcher  
-Past week:
+Past week:  
 Current week:
 
 
 ## Week 6 - Sunday, Nov. 19, 2017
 
 ### Matt Fleetwood
-Past week: 
+Past week:  
 Current week:                                           
 
 ### Bruce Griffin
 Past week:  
-Current week:
+Current week:  
 
 ### Jeffrey Udall 
 Past week: Met with Andrew to go over our boar layout. Worked with Bruce implement fixes from Andrew and finalize our board layout files before printing PCB.  
 Current week: Will order stencil from Osh Stencil when professor sends stencil file out.
 
 ### James Witcher  
-Past week:
-Current week:
+Past week:  
+Current week:  
 
 
 ## Week 5 - Sunday, Nov. 12, 2017
@@ -116,7 +116,7 @@ Past week: Worked on Homework 5, ordered new Arduino test board
 Current week: Help finalize schematic and draft board layout
 
 ### James Witcher  
-Past week: Troubleshooting possible memory issue, Jeff to order arduino mega.
+Past week: Troubleshooting possible memory issue, Jeff to order arduino mega.  
 Current week: Final schematic submitted. Met with team.
 
 ## Week 3 - Sunday, October 29, 2017
