@@ -9,7 +9,7 @@ Past week:
 Current week:
 
 ### Jeffrey Udall 
-Past week: Flashed microcontroller with arduino bootloader, ordered 
+Past week: Flashed microcontroller with arduino bootloader, ordered   
 Current week: Trouble shooting microcontroller programing errors. Edited and added content to presentation slides. Picked up ordered parts. Will present final project on Thursday.
 
 ### James Witcher  
@@ -28,7 +28,7 @@ Past week:
 Current week:
 
 ### Jeffrey Udall 
-Past week: Ordered stencil from Osh Stencil.
+Past week: Ordered stencil from Osh Stencil.  
 Current week: Will load Arduino boot-loader onto micro-controller so we can upload the color sensor program to it.
 
 ### James Witcher  
@@ -47,7 +47,7 @@ Past week:
 Current week:
 
 ### Jeffrey Udall 
-Past week: Met with Andrew to go over our boar layout. Worked with Bruce implement fixes from Andrew and finalize our board layout files before printing PCB. 
+Past week: Met with Andrew to go over our boar layout. Worked with Bruce implement fixes from Andrew and finalize our board layout files before printing PCB.  
 Current week: Will order stencil from Osh Stencil when professor sends stencil file out.
 
 ### James Witcher  
@@ -83,7 +83,7 @@ Past week: Help finalize schematic and draft board layout
 Current week: Meet with instructor and group to finalize board layout. Update GitHub pages.
 
 ### James Witcher  
-Past week:Troubleshooting possible memory issue, Jeff to order arduino mega.   
+Past week: Troubleshooting possible memory issue, Jeff to order arduino mega.   
 Current week: Board layout submitted. Parts ordered. 
 
 
@@ -117,7 +117,7 @@ Current week: Help finalize schematic and draft board layout
 
 ### James Witcher  
 Past week: Troubleshooting possible memory issue, Jeff to order arduino mega.
-Current week:Final schematic submitted. Met with team.
+Current week: Final schematic submitted. Met with team.
 
 ## Week 3 - Sunday, October 29, 2017
 
