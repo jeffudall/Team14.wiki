@@ -9,8 +9,8 @@ Past week:
 Current week:
 
 ### Jeffrey Udall 
-Past week: 
-Current week:
+Past week: Flashed microcontroller with arduino bootloader, ordered 
+Current week: Trouble shooting microcontroller programing errors. Edited and added content to presentation slides. Picked up ordered parts. Will present final project on Thursday.
 
 ### James Witcher  
 Past week:
@@ -28,8 +28,8 @@ Past week:
 Current week:
 
 ### Jeffrey Udall 
-Past week: 
-Current week:
+Past week: Ordered stencil from Osh Stencil.
+Current week: Will load Arduino boot-loader onto micro-controller so we can upload the color sensor program to it.
 
 ### James Witcher  
 Past week:
@@ -47,8 +47,8 @@ Past week:
 Current week:
 
 ### Jeffrey Udall 
-Past week: 
-Current week:
+Past week: Met with Andrew to go over our boar layout. Worked with Bruce implement fixes from Andrew and finalize our board layout files before printing PCB. 
+Current week: Will order stencil from Osh Stencil when professor sends stencil file out.
 
 ### James Witcher  
 Past week:
