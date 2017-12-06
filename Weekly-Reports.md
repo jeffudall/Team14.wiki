@@ -10,7 +10,7 @@
 
 ### Jeffrey Udall 
 <b>Past week:</b> Flashed microcontroller with arduino bootloader, ordered 
-<br><b>Current week:</b>Trouble shooting microcontroller programing errors. Edited and added content to presentation slides. Picked up ordered parts. Will present final project on Thursday.
+<br><b>Current week:</b> Trouble shooting microcontroller programing errors. Edited and added content to presentation slides. Picked up ordered parts. Will present final project on Thursday.
 
 ### James Witcher
 <b>Past week:</b>
@@ -30,7 +30,7 @@
 
 ### Jeffrey Udall 
 <b>Past week:</b> Ordered stencil from Osh Stencil.
-<br><b>Current week:</b>Will load Arduino boot-loader onto micro-controller so we can upload the color sensor program to it.
+<br><b>Current week:</b> Will load Arduino boot-loader onto micro-controller so we can upload the color sensor program to it.
 
 ### James Witcher
 <b>Past week:</b>
@@ -50,7 +50,7 @@
 
 ### Jeffrey Udall 
 <b>Past week:</b> Met with Andrew to go over our boar layout. Worked with Bruce implement fixes from Andrew and finalize our board layout files before printing PCB.
-<br><b>Current week:</b>Will order stencil from Osh Stencil when professor sends stencil file out.
+<br><b>Current week:</b> Will order stencil from Osh Stencil when professor sends stencil file out.
 
 ### James Witcher
 <b>Past week:</b>
@@ -86,7 +86,7 @@
 
 ### James Witcher
 <b>Past week:</b> Troubleshooting possible memory issue, Jeff to order arduino mega. 
-<br><b>Current week:</b>Board layout submitted. Parts ordered. 
+<br><b>Current week:</b> Board layout submitted. Parts ordered. 
 
 
 ***
@@ -115,11 +115,11 @@
 
 ### Jeffrey Udall 
 <b>Past week:</b> Worked on Homework 5, ordered new Arduino test board
-<br><b>Current week:</b>Help finalize schematic and draft board layout
+<br><b>Current week:</b> Help finalize schematic and draft board layout
 
 ### James Witcher
 <b>Past week:</b> Troubleshooting possible memory issue, Jeff to order arduino mega.
-<br><b>Current week:</b>Final schematic submitted. Met with team.
+<br><b>Current week:</b> Final schematic submitted. Met with team.
 
 
 ***
@@ -151,7 +151,7 @@
 
 ### Jeffrey Udall 
 <b>Past week:</b> Helped research and compile the HW3 document on decision making. Researched EAGLE CAD files for components of our test board for our schematic. Made new schematic file in EAGLE CAD with Arduino board and color sensor and uploaded to GitHub page.
-<br><b>Current week:</b>Finish preliminary schematic and work on project schedule for homework 4
+<br><b>Current week:</b> Finish preliminary schematic and work on project schedule for homework 4
 
 ### James Witcher
 <b>Past week:</b> 
@@ -191,11 +191,11 @@
 
 ### Jeffrey Udall 
 <b>Past week:</b> Helped research and compile the HW3 document on decision making. Researched EAGLE CAD files for components of our test board for our schematic. Made new schematic file in EAGLE CAD with Arduino board and color sensor and uploaded to GitHub page.
-<br><b>Current week:</b>Finish preliminary schematic and work on project schedule for homework 4
+<br><b>Current week:</b> Finish preliminary schematic and work on project schedule for homework 4
 
 ### James Witcher
 <b>Past week:</b> Initial prototype to work next will need to incorporate LCD 
-<br><b>Current week:</b>Preliminary schematic turned in for homework 4 
+<br><b>Current week:</b> Preliminary schematic turned in for homework 4 
 
 
 ***
@@ -221,7 +221,7 @@
 
 ### Jeffrey Udall
 <b>Past week:</b> I added the color selector sketch to the Github proposal page. I also took the Eagle CAD class on Saturday morning.
-<br><b>Current week:</b>Drew new sketch (V2). Contributed to the Product Design Specification document. 
+<br><b>Current week:</b> Drew new sketch (V2). Contributed to the Product Design Specification document. 
 
 ### James Witcher 
 <b>Past week:</b> Parts for prototype ordered/received, and initial prototype built. Spent better part of time getting software to connect and get color indicator to work.
