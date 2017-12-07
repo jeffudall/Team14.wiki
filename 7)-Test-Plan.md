@@ -14,17 +14,17 @@ xmlns="http://www.w3.org/TR/REC-html40">
  <o:DocumentProperties>
   <o:Author>Etcyl</o:Author>
   <o:LastAuthor>Jeff Udall</o:LastAuthor>
-  <o:Revision>3</o:Revision>
-  <o:TotalTime>10</o:TotalTime>
+  <o:Revision>4</o:Revision>
+  <o:TotalTime>12</o:TotalTime>
   <o:LastPrinted>2017-12-07T17:28:00Z</o:LastPrinted>
   <o:Created>2017-12-07T17:31:00Z</o:Created>
-  <o:LastSaved>2017-12-07T17:35:00Z</o:LastSaved>
+  <o:LastSaved>2017-12-07T17:37:00Z</o:LastSaved>
   <o:Pages>1</o:Pages>
-  <o:Words>984</o:Words>
-  <o:Characters>5609</o:Characters>
-  <o:Lines>46</o:Lines>
-  <o:Paragraphs>13</o:Paragraphs>
-  <o:CharactersWithSpaces>6580</o:CharactersWithSpaces>
+  <o:Words>960</o:Words>
+  <o:Characters>5478</o:Characters>
+  <o:Lines>45</o:Lines>
+  <o:Paragraphs>12</o:Paragraphs>
+  <o:CharactersWithSpaces>6426</o:CharactersWithSpaces>
   <o:Version>16.00</o:Version>
  </o:DocumentProperties>
  <o:OfficeDocumentSettings>
@@ -1341,23 +1341,13 @@ span.SpellE
 	margin:1.0in 1.0in 1.0in 1.0in;
 	mso-header-margin:.5in;
 	mso-footer-margin:.5in;
-	mso-page-numbers:0;
+	mso-page-numbers:1;
 	mso-title-page:yes;
+	mso-footer:url("HW7_Team14_Test_Plan_files/header.htm") f1;
+	mso-first-footer:url("HW7_Team14_Test_Plan_files/header.htm") ff1;
 	mso-paper-source:0;}
 div.WordSection1
 	{page:WordSection1;}
-@page WordSection2
-	{size:8.5in 11.0in;
-	margin:1.0in 1.0in 1.0in 1.0in;
-	mso-header-margin:.5in;
-	mso-footer-margin:.5in;
-	mso-page-numbers:1;
-	mso-title-page:yes;
-	mso-footer:url("HW7_Team14_Test_Plan_files/header.htm") f2;
-	mso-first-footer:url("HW7_Team14_Test_Plan_files/header.htm") ff2;
-	mso-paper-source:0;}
-div.WordSection2
-	{page:WordSection2;}
  /* List Definitions */
  @list l0
 	{mso-list-id:88894875;
@@ -2554,130 +2544,6 @@ table.MsoTableGrid
 <body lang=EN-US link="#0563C1" vlink="#954F72" style='tab-interval:.5in'>
 
 <div class=WordSection1>
-
-<p style='margin:0in;margin-bottom:.0001pt;line-height:150%;background:white'><span
-style='font-family:"Calibri Light",sans-serif;mso-ascii-theme-font:major-latin;
-mso-hansi-theme-font:major-latin;mso-bidi-font-family:Arial;color:#24292E'><o:p>&nbsp;</o:p></span></p>
-
-<p style='margin:0in;margin-bottom:.0001pt;line-height:150%;background:white'><span
-style='font-family:"Calibri Light",sans-serif;mso-ascii-theme-font:major-latin;
-mso-hansi-theme-font:major-latin;mso-bidi-font-family:Arial;color:#24292E'><o:p>&nbsp;</o:p></span></p>
-
-<p style='margin:0in;margin-bottom:.0001pt;line-height:150%;background:white'><span
-style='font-family:"Calibri Light",sans-serif;mso-ascii-theme-font:major-latin;
-mso-hansi-theme-font:major-latin;mso-bidi-font-family:Arial;color:#24292E'><o:p>&nbsp;</o:p></span></p>
-
-<p style='margin:0in;margin-bottom:.0001pt;line-height:150%;background:white'><span
-style='font-family:"Calibri Light",sans-serif;mso-ascii-theme-font:major-latin;
-mso-hansi-theme-font:major-latin;mso-bidi-font-family:Arial;color:#24292E'><o:p>&nbsp;</o:p></span></p>
-
-<p style='margin:0in;margin-bottom:.0001pt;mso-add-space:auto;line-height:150%;
-background:white'><span style='font-family:"Calibri Light",sans-serif;
-mso-ascii-theme-font:major-latin;mso-hansi-theme-font:major-latin;mso-bidi-font-family:
-Arial;color:#24292E'><o:p>&nbsp;</o:p></span></p>
-
-<p class=MsoNormalCxSpFirst align=center style='text-align:center;line-height:
-150%'><span style='font-size:12.0pt;mso-bidi-font-size:11.0pt;line-height:150%;
-color:#2E74B5;mso-themecolor:accent1;mso-themeshade:191'>ECE 411 <o:p></o:p></span></p>
-
-<p class=MsoNormalCxSpLast align=center style='text-align:center;line-height:
-150%'><span style='font-size:12.0pt;mso-bidi-font-size:11.0pt;line-height:150%;
-color:#2E74B5;mso-themecolor:accent1;mso-themeshade:191'>Homework 7<o:p></o:p></span></p>
-
-<h1 align=center style='text-align:center;line-height:150%'><a
-name="_Toc499049448"></a><a name="_Toc499043315"></a><a name="_Toc499043280"></a><a
-name="_Toc499040791"><span style='mso-bookmark:_Toc499043280'><span
-style='mso-bookmark:_Toc499043315'><span style='mso-bookmark:_Toc499049448'><span
-style='font-size:36.0pt;line-height:150%'>Test Plan</span></span></span></span></a><span
-style='font-size:36.0pt;line-height:150%'><o:p></o:p></span></h1>
-
-<p class=MsoNormal align=center style='text-align:center;line-height:150%'><a
-name="_Toc499043316"></a><a name="_Toc499043281"></a><a name="_Toc499040792"></a><a
-name="_Toc498985644"><span style='mso-bookmark:_Toc499040792'><span
-style='mso-bookmark:_Toc499043281'><span style='mso-bookmark:_Toc499043316'><span
-style='font-size:36.0pt;line-height:150%'>Color Detector</span></span></span></span></a><span
-style='font-size:36.0pt;line-height:150%'> Device<o:p></o:p></span></p>
-
-<p class=MsoNormal align=center style='text-align:center;line-height:150%'><span
-style='font-size:20.0pt;line-height:150%;color:#2E74B5;mso-themecolor:accent1;
-mso-themeshade:191'>Group 14<o:p></o:p></span></p>
-
-<p align=center style='margin:0in;margin-bottom:.0001pt;text-align:center;
-line-height:150%;background:white'><span style='font-family:"Calibri Light",sans-serif;
-mso-ascii-theme-font:major-latin;mso-hansi-theme-font:major-latin;mso-bidi-font-family:
-Arial;color:#24292E'>Bruce Griffin</span><span style='font-family:"Calibri Light",sans-serif;
-mso-ascii-theme-font:major-latin;mso-hansi-theme-font:major-latin;mso-bidi-font-family:
-"Times New Roman"'><o:p></o:p></span></p>
-
-<p align=center style='margin:0in;margin-bottom:.0001pt;text-align:center;
-line-height:150%;background:white'><span style='font-family:"Calibri Light",sans-serif;
-mso-ascii-theme-font:major-latin;mso-hansi-theme-font:major-latin;mso-bidi-font-family:
-Arial;color:#24292E'>James Witcher</span><span style='font-family:"Calibri Light",sans-serif;
-mso-ascii-theme-font:major-latin;mso-hansi-theme-font:major-latin;mso-bidi-font-family:
-"Times New Roman"'><o:p></o:p></span></p>
-
-<p align=center style='margin:0in;margin-bottom:.0001pt;text-align:center;
-line-height:150%;background:white'><span style='font-family:"Calibri Light",sans-serif;
-mso-ascii-theme-font:major-latin;mso-hansi-theme-font:major-latin;mso-bidi-font-family:
-Arial;color:#24292E'>Jeffrey Udall</span><span style='font-family:"Calibri Light",sans-serif;
-mso-ascii-theme-font:major-latin;mso-hansi-theme-font:major-latin;mso-bidi-font-family:
-"Times New Roman"'><o:p></o:p></span></p>
-
-<p align=center style='margin:0in;margin-bottom:.0001pt;text-align:center;
-line-height:150%;background:white'><span style='font-family:"Calibri Light",sans-serif;
-mso-ascii-theme-font:major-latin;mso-hansi-theme-font:major-latin;mso-bidi-font-family:
-Arial;color:#24292E'>Matt Fleetwood<o:p></o:p></span></p>
-
-<p align=center style='margin:0in;margin-bottom:.0001pt;text-align:center;
-line-height:150%;background:white'><span style='font-family:"Calibri Light",sans-serif;
-mso-ascii-theme-font:major-latin;mso-hansi-theme-font:major-latin;mso-bidi-font-family:
-Arial;color:#24292E'><o:p>&nbsp;</o:p></span></p>
-
-<p style='margin:0in;margin-bottom:.0001pt;line-height:150%;background:white'><span
-style='font-family:"Calibri Light",sans-serif;mso-ascii-theme-font:major-latin;
-mso-hansi-theme-font:major-latin;mso-bidi-font-family:Arial;color:#24292E'><o:p>&nbsp;</o:p></span></p>
-
-<p style='margin:0in;margin-bottom:.0001pt;line-height:150%;background:white'><span
-style='font-family:"Calibri Light",sans-serif;mso-ascii-theme-font:major-latin;
-mso-hansi-theme-font:major-latin;mso-bidi-font-family:Arial;color:#24292E'><o:p>&nbsp;</o:p></span></p>
-
-<p style='margin:0in;margin-bottom:.0001pt;line-height:150%;background:white'><span
-style='font-family:"Calibri Light",sans-serif;mso-ascii-theme-font:major-latin;
-mso-hansi-theme-font:major-latin;mso-bidi-font-family:Arial;color:#24292E'><o:p>&nbsp;</o:p></span></p>
-
-<p style='margin:0in;margin-bottom:.0001pt;line-height:150%;background:white'><span
-style='font-family:"Calibri Light",sans-serif;mso-ascii-theme-font:major-latin;
-mso-hansi-theme-font:major-latin;mso-bidi-font-family:Arial;color:#24292E'><o:p>&nbsp;</o:p></span></p>
-
-<p align=center style='margin:0in;margin-bottom:.0001pt;text-align:center;
-line-height:150%;background:white'><span style='font-family:"Calibri Light",sans-serif;
-mso-ascii-theme-font:major-latin;mso-hansi-theme-font:major-latin;mso-bidi-font-family:
-Arial;color:#24292E'>Revision 0.1<o:p></o:p></span></p>
-
-<p align=center style='margin:0in;margin-bottom:.0001pt;text-align:center;
-line-height:150%;background:white'><span style='font-family:"Calibri Light",sans-serif;
-mso-ascii-theme-font:major-latin;mso-hansi-theme-font:major-latin;mso-bidi-font-family:
-Arial;color:#24292E'><o:p>&nbsp;</o:p></span></p>
-
-<p align=center style='margin:0in;margin-bottom:.0001pt;text-align:center;
-line-height:150%;background:white'><span style='font-family:"Calibri Light",sans-serif;
-mso-ascii-theme-font:major-latin;mso-hansi-theme-font:major-latin;mso-bidi-font-family:
-Arial;color:#24292E'>11/30/2017<o:p></o:p></span></p>
-
-<p class=MsoNormal style='line-height:150%'><a name="_Toc498985647"><o:p>&nbsp;</o:p></a></p>
-
-</div>
-
-<span style='font-size:16.0pt;line-height:150%;font-family:"Calibri Light",sans-serif;
-mso-ascii-theme-font:major-latin;mso-fareast-font-family:"Times New Roman";
-mso-fareast-theme-font:major-fareast;mso-hansi-theme-font:major-latin;
-mso-bidi-font-family:"Times New Roman";mso-bidi-theme-font:major-bidi;
-color:#2E74B5;mso-themecolor:accent1;mso-themeshade:191;mso-ansi-language:EN-US;
-mso-fareast-language:EN-US;mso-bidi-language:AR-SA'><br clear=all
-style='page-break-before:always;mso-break-type:section-break'>
-<span style='mso-bookmark:_Toc498985647'></span></span>
-
-<div class=WordSection2>
 
 <h1 style='line-height:150%'><a name="_Toc499049449"></a><a name=Background></a><span
 style='mso-bookmark:_Toc499049449'><b style='mso-bidi-font-weight:normal'>Introduction</b></span><a
