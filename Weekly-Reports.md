@@ -12,7 +12,7 @@ Spent 3 hours creating the ppt presentation.
 Helped use the oscilloscope to check the clock pulse on our PCB.
 
 ### Bruce Griffin
-<b>Past week:</b>
+<b>Past week:</b> Waited for board stencil to arrive. After James soldered the board worked on loading the bootloader onto the microcontroller and programming. The program wouldn't load so spent time troubleshooting and researching alternate methods of programming.
 <br><b>Current week:</b> Worked on figuring out the issue with programming the microcontroller. Soldered OLED, color sensor, power switch, and scan button to board. Fit parts into enclosure. Practiced demonstration.
 
 ### Jeffrey Udall 
@@ -36,8 +36,8 @@ Tested all helper functions.
 Used 2.5 hours to work on the 'Test Plan' document.
 
 ### Bruce Griffin
-<b>Past week:</b>
-<br><b>Current week:</b> 
+<b>Past week:</b> Worked on board layout on eaglecad and getting design ready to send to OSH park. Met with Andrew to view our design and had to make some changes to the board file.
+<br><b>Current week:</b> Waited for board stencil to arrive. After James soldered the board worked on loading the bootloader onto the microcontroller and programming. The program wouldn't load so spent time troubleshooting and researching alternate methods of programming.
 
 ### Jeffrey Udall 
 <b>Past week:</b> Ordered stencil from Osh Stencil.
@@ -64,8 +64,8 @@ Started reading about the bootloader process
 Tested new colors: pink, purple, orange, brown, grey
 
 ### Bruce Griffin
-<b>Past week:</b>
-<br><b>Current week:</b> 
+<b>Past week:</b> Worked on schematic and board layout. Worked out final stages of design with group.
+<br><b>Current week:</b> Worked on board layout on eaglecad and getting design ready to send to OSH park. Met with Andrew to view our design and had to make some changes to the board file.
 
 ### Jeffrey Udall 
 <b>Past week:</b> Met with Andrew to go over our boar layout. Worked with Bruce implement fixes from Andrew and finalize our board layout files before printing PCB.
@@ -96,8 +96,8 @@ Tested new colors: pink, purple, orange, brown, grey
 <br>- Met with the team Saturday, 11-4  
 
 ### Bruce Griffin
-<b>Past week:</b>
-<br><b>Current week:</b> 
+<b>Past week:</b> Worked on block diagrams. Looked at different amplifier circuits for audio output.
+<br><b>Current week:</b> Worked on schematic and board layout. Worked out final stages of design with group.
 
 ### Jeffrey Udall 
 <b>Past week:</b> Help finalize schematic and draft board layout
@@ -129,8 +129,8 @@ Tested new colors: pink, purple, orange, brown, grey
 <br>- Met with the team Saturday, 11-4 
 
 ### Bruce Griffin
-<b>Past week:</b>
-<br><b>Current week:</b> 
+<b>Past week:</b> Worked on decision making homework. Did a tutorial of eaglecad and began practicing building circuits.
+<br><b>Current week:</b> Worked on block diagrams. Looked at different amplifier circuits for audio output.
 
 ### Jeffrey Udall 
 <b>Past week:</b> Worked on Homework 5, ordered new Arduino test board
@@ -165,8 +165,8 @@ Tested new colors: pink, purple, orange, brown, grey
 <br>- Met with the team 1 PM Sunday, 10-29 
 
 ### Bruce Griffin
-<b>Past week:</b>
-<br><b>Current week:</b> 
+<b>Past week:</b> Looked up different RGB values for different colors and their associated hex codes. Tested RGB sensor and got an idea of values it outputs.
+<br><b>Current week:</b> Worked on decision making homework. Did a tutorial of eaglecad and began practicing building circuits.
 
 ### Jeffrey Udall 
 <b>Past week:</b> Helped research and compile the HW3 document on decision making. Researched EAGLE CAD files for components of our test board for our schematic. Made new schematic file in EAGLE CAD with Arduino board and color sensor and uploaded to GitHub page.
@@ -205,8 +205,8 @@ Tested new colors: pink, purple, orange, brown, grey
 <br>- Met with the team 1 PM Sunday, 10-22 
 
 ### Bruce Griffin
-<b>Past week:</b>
-<br><b>Current week:</b> 
+<b>Past week:</b> Met with group and discussed different ideas for our project and worked on the PDS document. Looked up different options for powering the project.
+<br><b>Current week:</b> Looked up different RGB values for different colors and their associated hex codes. Tested RGB sensor and got an idea of values it outputs.
 
 ### Jeffrey Udall 
 <b>Past week:</b> Helped research and compile the HW3 document on decision making. Researched EAGLE CAD files for components of our test board for our schematic. Made new schematic file in EAGLE CAD with Arduino board and color sensor and uploaded to GitHub page.
@@ -235,8 +235,8 @@ Tested new colors: pink, purple, orange, brown, grey
 <br>- Met with the team 1 PM Sunday, 10-14
 
 ### Bruce Griffin
-<b>Past week:</b>
-<br><b>Current week:</b> 
+<b>Past week:</b> Met group and picked idea for project. Decided to do color detector, started researching different ways to implement idea.
+<br><b>Current week:</b> Met with group and discussed different ideas for our project and worked on the PDS document. Looked up different options for powering the project.
 
 ### Jeffrey Udall
 <b>Past week:</b> I added the color selector sketch to the Github proposal page. I also took the Eagle CAD class on Saturday morning.
