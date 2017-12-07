@@ -37,14 +37,5 @@ The device should take a reading of the sensor each time the button is pressed. 
 
 ## Marketing Requirements
 
-## Bill of Materials (tentative)
-
-Product  Cost ($)
-- Processor $2
-- RGB sensor $8
-- LCD $16
-- Haptic actuator $8
-- Resistors $2
-- Wires $10
-- Speaker $22
-Tentative Bill of Materials (total) $68
+## Bill of Materials 
+![BoM](https://raw.githubusercontent.com/jeffudall/Team14/master/images/BoM_final.png)
