@@ -13,7 +13,7 @@ Helped use the oscilloscope to check the clock pulse on our PCB.
 
 ### Bruce Griffin
 <b>Past week:</b>
-<br><b>Current week:</b> 
+<br><b>Current week:</b> Worked on figuring out the issue with programming the microcontroller. Soldered OLED, color sensor, power switch, and scan button to board. Fit parts into enclosure. Practiced demonstration.
 
 ### Jeffrey Udall 
 <b>Past week:</b> Flashed microcontroller with arduino bootloader, ordered 
