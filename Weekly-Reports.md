@@ -2,14 +2,14 @@
 
 ### Matt Fleetwood
 <b>Past week:</b> Finished designing helper functions.
-<b> Tested all helper functions.
-<b> Used 2.5 hours to work on the 'Test Plan' document.
+Tested all helper functions.
+Used 2.5 hours to work on the 'Test Plan' document.
 <br><b>Current week:</b> Finished the bootloader process.
-<b> Used an Arduino Uno to upload the firmware to our team's PCB.
-<b> Tested firmware upload success by uploading 'Blink' (LED blink) program, used multi-meter to detect the 'Blink' oscillations.
-<b> Tested the firmware on our team's PCB.
-<b> Spent 3 hours creating the ppt presentation. 
-<b> Helped use the oscilloscope to check the clock pulse on our PCB.
+Used an Arduino Uno to upload the firmware to our team's PCB.
+Tested firmware upload success by uploading 'Blink' (LED blink) program, used multi-meter to detect the 'Blink' oscillations.
+Tested the firmware on our team's PCB.
+Spent 3 hours creating the ppt presentation. 
+Helped use the oscilloscope to check the clock pulse on our PCB.
 
 ### Bruce Griffin
 <b>Past week:</b>
@@ -29,11 +29,11 @@
 
 ### Matt Fleetwood
 <b>Past week:</b> Started designing helper functions
-<br> Started reading about the bootloader process
-<br> Tested new colors: pink, purple, orange, brown, grey
+Started reading about the bootloader process
+Tested new colors: pink, purple, orange, brown, grey
 <br><b>Current week:</b> Finished designing helper functions.
-<b> Tested all helper functions.
-<b> Used 2.5 hours to work on the 'Test Plan' document.
+Tested all helper functions.
+Used 2.5 hours to work on the 'Test Plan' document.
 
 ### Bruce Griffin
 <b>Past week:</b>
@@ -53,15 +53,15 @@
 
 ### Matt Fleetwood
 <b>Past week:<br>- Decided to remove SD card module + speaker from the final product
-<br>- Researched operation of the OLED (LCD) device
-<br>- Tested OLED device on the Arduino Uno board
-<br>- Re-wrote program (for modularity and abstraction) using functions
-<br>- Worked on next HW assignment (#6)
-<br>- Worked on final documentation report
-<br>- Met with the team Saturday, 11-4  
+- Researched operation of the OLED (LCD) device
+- Tested OLED device on the Arduino Uno board
+- Re-wrote program (for modularity and abstraction) using functions
+- Worked on next HW assignment (#6)
+- Worked on final documentation report
+- Met with the team Saturday, 11-4  
 <br>Current week:</b> Started designing helper functions
-<br> Started reading about the bootloader process
-<br> Tested new colors: pink, purple, orange, brown, grey
+Started reading about the bootloader process
+Tested new colors: pink, purple, orange, brown, grey
 
 ### Bruce Griffin
 <b>Past week:</b>
